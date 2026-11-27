@@ -1,0 +1,49 @@
+{
+  "folio": "COT-2026-007",
+  "fecha": "2026-11-27",
+  "cliente": "AMLL",
+  "proyecto": "Piezas animadas · Lucha libre",
+  "vigencia": "15 días",
+  "paquetes": true,
+  "items": [
+    {
+      "titulo": "Cartel.",
+      "puntos": [
+        "1 cartel animado de 10 a 15 s, en vertical 9:16 y cuadrado 1:1.",
+        "4 presentaciones de luchadores de 8 a 10 s (foto, nombre y apodo)."
+      ],
+      "periodo": "Por función",
+      "precio": 2800
+    },
+    {
+      "titulo": "Estelar.",
+      "puntos": [
+        "Todo lo del paquete Cartel, con 8 presentaciones en lugar de 4.",
+        "1 tarjeta “versus” animada para la lucha estelar.",
+        "3 historias de cuenta regresiva (faltan 3, 2 y 1 días)."
+      ],
+      "periodo": "Por función",
+      "precio": 5500
+    },
+    {
+      "titulo": "Arena.",
+      "puntos": [
+        "Todo lo del paquete Estelar, con presentaciones para toda la función (hasta 12 luchadores).",
+        "1 reel promocional de 30 s con música y efectos.",
+        "1 video para pantalla en la arena, horizontal 16:9 de 30 a 60 s."
+      ],
+      "periodo": "Por función",
+      "precio": 9000
+    }
+  ],
+  "iva": 0.16,
+  "incluyen": "**Todos los paquetes incluyen:** animación a partir del cartel de AMLL, recorte de las fotos de luchadores que lo necesiten y archivos MP4 listos para redes. El diseño de la plantilla de presentaciones con la imagen de AMLL va **sin costo en la primera función**.",
+  "notas": [
+    "Entrega **10 días hábiles** después de recibir el cartel y las fotos de los luchadores. **10% de descuento** al contratar 2 o más funciones en el mismo mes."
+  ],
+  "condiciones": [
+    "Incluye dos rondas de ajustes por pieza. Cambios adicionales o de alcance se cotizan por separado.",
+    "Los pagos se realizarán de manera que se cubra el **50% al confirmar la función y 50% contra entrega.**",
+    "Precios en pesos mexicanos. **Sin factura:** columna Precio. **Con factura (CFDI):** columna Con IVA."
+  ]
+}
