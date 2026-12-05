@@ -100,8 +100,8 @@ const reemplazos = [
     '<title>Rubén Rivera — Motion Graphics, Video Editing &amp; Web Design for Agencies and Athletes</title>',
   ],
   [
-    'content="Motion graphics 2D/3D, edición de video, diseño web UI/UX y soporte de marca blanca para agencias de marketing deportivo, representantes y jugadores profesionales. 9 años de experiencia. Querétaro, México."',
-    'content="2D/3D motion graphics, video editing, UI/UX web design and white-label support for sports marketing agencies, representatives and professional athletes. 9 years of experience. Querétaro, Mexico."',
+    'content="Motion graphics 2D/3D, edición de video y diseño web UI/UX para agencias de marketing deportivo, representantes y jugadores. 9 años de experiencia."',
+    'content="2D/3D motion graphics, video editing and UI/UX web design for sports marketing agencies, representatives and players. 9 years of experience."',
   ],
   [
     'content="Rubén Rivera — Motion Graphics, Video y Web para Agencias y Jugadores"',
