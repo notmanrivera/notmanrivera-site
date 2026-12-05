@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Doce URLs, sin build step que mantenga fechas. Se quitaron <lastmod>,
+<!-- Catorce URLs, sin build step que mantenga fechas. Se quitaron <lastmod>,
      <changefreq> y <priority> a proposito: Google ignora los dos ultimos por
      completo, y solo hace caso a lastmod si es fiable. Una fecha puesta a
      mano se queda vieja al primer cambio que se nos olvide, y una fecha

@@ -73,11 +73,11 @@
     padding:8px 0;text-decoration:underline;text-underline-offset:4px;
   }
   .idioma:hover,.idioma:focus-visible{color:var(--paper)}
-  h1{
+  h1, .estado h2{
     font-family:var(--disp);font-weight:400;text-transform:uppercase;line-height:.95;
     font-size:clamp(2.2rem,6vw,3.6rem);letter-spacing:.01em;margin-bottom:18px;
   }
-  h1 em{font-style:normal;color:var(--violet-hi)}
+  h1 em, .estado h2 em{font-style:normal;color:var(--violet-hi)}
   p{color:#d8d2e6;margin-bottom:16px}
   p.intro{color:var(--paper);font-size:1.1rem}
   a{color:var(--violet-hi);text-decoration:underline;text-underline-offset:3px}
@@ -235,7 +235,7 @@
 
   <!-- Sin código, código que no existe, o invitación cerrada -->
   <section class="estado" id="invalida">
-    <h1 data-es="Esta liga no <em>funciona</em>" data-en="This link doesn't <em>work</em>">Esta liga no <em>funciona</em></h1>
+    <h2 data-es="Esta liga no <em>funciona</em>" data-en="This link doesn't <em>work</em>">Esta liga no <em>funciona</em></h2>
     <p class="intro" data-es="Este formulario es solo por invitación y la liga que abriste no es válida o ya se cerró." data-en="This form is by invitation only, and the link you opened isn't valid or has been closed.">Este formulario es solo por invitación y la liga que abriste no es válida o ya se cerró.</p>
     <p><span data-es="Si te pedí una reseña, escríbeme a" data-en="If I asked you for a review, write to me at">Si te pedí una reseña, escríbeme a</span> <!--email_off--><a href="mailto:hola@notmanrivera.com">hola@notmanrivera.com</a><!--/email_off--> <span data-es="y te mando una nueva." data-en="and I'll send you a new one.">y te mando una nueva.</span></p>
     <a class="volver" href="/" data-es="Ir a notmanrivera.com" data-en="Go to notmanrivera.com">Ir a notmanrivera.com</a>
@@ -313,7 +313,7 @@
 
   <!-- Enviada -->
   <section class="estado" id="gracias" tabindex="-1">
-    <h1 id="gracias-titulo"></h1>
+    <h2 id="gracias-titulo"></h2>
     <p class="intro" data-es="Tu reseña ya me llegó. La reviso, corrijo solo lo de estilo y la publico en el sitio en los próximos días." data-en="Your review reached me. I'll review it, fix only the style, and publish it on the site in the next few days.">Tu reseña ya me llegó. La reviso, corrijo solo lo de estilo y la publico en el sitio en los próximos días.</p>
     <div class="cita" id="copia"></div>
     <p><span data-es="Si quieres cambiar algo, vuelve a abrir tu liga y mándala otra vez, o escríbeme a" data-en="If you want to change anything, open your link again and resend it, or write to me at">Si quieres cambiar algo, vuelve a abrir tu liga y mándala otra vez, o escríbeme a</span> <!--email_off--><a href="mailto:hola@notmanrivera.com">hola@notmanrivera.com</a><!--/email_off-->.</p>
